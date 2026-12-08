@@ -1,0 +1,41 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SkillSwap Feature Hub</title>
+<link rel="stylesheet" href="style.css">
+<style>
+#skillswap-tools{max-width:1200px}
+#skillswap-tools .tiles{margin-top:24px}
+#skillswap-tools article{min-width:0}
+#skillswap-tools input{max-width:520px;margin:16px 0}
+#skillswap-tools .table{overflow-x:auto;margin-top:18px}
+#skillswap-tools table{width:100%;border-collapse:collapse;background:var(--card)}
+#skillswap-tools th,#skillswap-tools td{padding:10px;text-align:left;border-bottom:1px solid var(--line)}
+#skillswap-tools th{text-transform:capitalize}
+</style>
+</head>
+<body>
+<nav>
+<b>SkillSwap</b>
+<a href="index.html">Feed</a>
+<a href="explore.html">Explore</a>
+<a href="requests.html">My requests</a>
+<a href="tools.html">Feature Hub</a>
+<a href="about.html">How it works</a>
+<span id="who"></span>
+<button id="out">Sign out</button>
+<button data-theme>Light or dark</button>
+</nav>
+<main id="skillswap-tools">
+<h1>SkillSwap Feature Hub</h1>
+<p>Loading features...</p>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+<script src="features-runtime.js"></script>
+<script src="features/01-member-directory.js"></script>
+</body>
+</html>
+
