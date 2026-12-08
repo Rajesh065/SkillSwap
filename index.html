@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Feed | SkillSwap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<b>SkillSwap</b>
+<a href="index.html">Feed</a>
+<a href="explore.html">Explore</a>
+<a href="requests.html">My requests</a>
+<a href="about.html">How it works</a>
+<a href="user.html">User</a>
+<a href="faculty.html">Faculty</a>
+<a href="admin.html">Admin</a>
+<a href="owner.html">Owner</a>
+<span id="who"></span>
+<button id="out">Sign out</button>
+<button data-theme>Light or dark</button>
+</nav>
+<main>
+<header class="hero"><h1>Trade what you know</h1><p>Teach one skill, learn another. No money changes hands.</p><a href="explore.html">Find a swap partner</a></header>
+<section class="tiles"><a href="explore.html?q=Python">Python</a><a href="explore.html?q=Cooking">Cooking</a><a href="explore.html?q=Guitar">Guitar</a><a href="explore.html?q=Photography">Photography</a><a href="explore.html?q=Spoken English">Spoken English</a><a href="explore.html?q=Solar repair">Solar repair</a><a href="explore.html?q=Yoga">Yoga</a><a href="explore.html?q=Tailoring">Tailoring</a><a href="explore.html?q=Gardening">Gardening</a><a href="explore.html?q=AI tools">AI tools</a><a href="explore.html?q=Video editing">Video editing</a><a href="explore.html?q=Accounting">Accounting</a></section>
+<h2>Community feed</h2>
+<form id="post"><input required maxlength="200" placeholder="I can teach..., I want to learn..."><button>Publish</button></form>
+<div id="feed"></div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

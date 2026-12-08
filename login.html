@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Sign in | SkillSwap</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<nav>
+<b>SkillSwap</b>
+<a href="index.html">Feed</a>
+<a href="explore.html">Explore</a>
+<a href="requests.html">My requests</a>
+<a href="about.html">How it works</a>
+<a href="user.html">User</a>
+<a href="faculty.html">Faculty</a>
+<a href="admin.html">Admin</a>
+<a href="owner.html">Owner</a>
+<span id="who"></span>
+<button id="out">Sign out</button>
+<button data-theme>Light or dark</button>
+</nav>
+<main>
+<div class="auth">
+<section class="pitch"><h2>Teach something. Learn something.</h2><p>Swap your time and skills with people in your city.</p></section>
+<form id="login"><h1>Welcome back</h1>
+<p>Pick a demo role to fill in the details, then sign in.</p>
+<div class="roles"><button type="button" data-fill="user">User</button><button type="button" data-fill="faculty">Faculty</button><button type="button" data-fill="admin">Admin</button><button type="button" data-fill="owner">Owner</button></div>
+<label>Email<input name="email" type="email" required autocomplete="username"></label>
+<label>Password<input name="pass" type="password" required autocomplete="current-password"></label>
+<button>Sign in</button><p id="msg" role="alert">The site scripts did not load. Extract the whole zip, then open login.html from the extracted folder.</p></form></div>
+</main>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

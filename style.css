@@ -1,0 +1,55 @@
+:root{--bg:#f1f3fb;--fg:#1b1d3a;--card:#fff;--line:#dfe2f2;--a:#4f35c9;--soft:#ebe7ff}
+.dark{--bg:#101225;--fg:#eceefd;--card:#1a1d38;--line:#30345c;--a:#a996ff;--soft:#2a2760}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;font:16px/1.6 "Segoe UI",system-ui,sans-serif;color:var(--fg);background:radial-gradient(ellipse at 100% 0,var(--soft),transparent 55%),var(--bg);background-attachment:fixed}
+nav{position:fixed;inset:0 auto 0 0;width:240px;display:flex;flex-direction:column;gap:4px;padding:22px 16px;overflow:auto;color:#fff;background:linear-gradient(170deg,#241266,#4425a8 60%,#6d2790)}
+nav[hidden]{display:none}
+nav b{font-size:1.5rem;margin-bottom:16px}
+nav a{color:#e4defe;text-decoration:none;padding:9px 14px;border-radius:10px}
+nav a:hover,nav a.here{background:#ffffff26;color:#fff}
+#who{margin-top:auto;font-size:.8rem;overflow-wrap:anywhere;padding-top:14px}
+nav button{background:#ffffff26}
+main{margin-left:240px;padding:32px clamp(16px,4vw,48px) 60px;max-width:1280px}
+.signin main{margin:0 auto;max-width:440px}
+h1{font-size:2.2rem;line-height:1.2;margin:0 0 12px}
+h2{margin:32px 0 12px}
+a{color:var(--a);font-weight:600}
+#feed,#results,#reqs{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;margin-top:18px}
+main:has(>article){display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:18px;align-content:start}
+main:has(>article)>:not(article){grid-column:1/-1}
+article,#login,.stats div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 6px 20px #23195014}
+#dash article{margin:10px 0}
+article h3{margin:0 0 6px}
+article a{display:inline-block;margin-right:12px}
+button,input{font:inherit;border-radius:10px;padding:10px 18px}
+button{border:0;cursor:pointer;background:#4f35c9;color:#fff;font-weight:600;margin:4px 6px 0 0}
+button:hover{filter:brightness(1.2)}
+button.on{background:#08705a}
+button[hidden]{display:none}
+input{width:100%;border:1px solid var(--line);background:var(--card);color:var(--fg)}
+:focus-visible{outline:3px solid #e0487a;outline-offset:2px}
+#login label{display:block;margin:12px 0;font-weight:600}
+#login button{width:100%}
+#msg{color:#d6336c}
+#post{display:flex;gap:10px;flex-wrap:wrap}
+#post input{flex:1;min-width:220px}
+.hero{padding:40px 32px;border-radius:22px;color:#fff;margin-bottom:24px;background:radial-gradient(circle at 90% 10%,#ff8fab80,transparent 40%),linear-gradient(120deg,#2c1680,#5b2be0 60%,#96267a)}
+.hero a{display:inline-block;background:#fff;color:#2c1680;padding:10px 20px;border-radius:10px;text-decoration:none}
+.tiles,.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:14px}
+.tiles a{background:var(--soft);padding:18px;border-radius:14px;text-align:center;text-decoration:none}
+.stats strong{display:block;font-size:2.2rem;color:var(--a)}
+.bar{display:flex;align-items:center;gap:10px;margin:8px 0}
+.bar span{width:120px}
+.bar i{height:16px;border-radius:8px;background:linear-gradient(90deg,#5b2be0,#e0487a)}
+@media(max-width:760px){nav{position:static;width:auto;flex-direction:row;flex-wrap:wrap}nav b{width:100%;margin:0}#who{margin:0;width:100%}main{margin:0}}
+.signin{background:linear-gradient(135deg,#1d0f5c,#5b2be0 50%,#b02a78)}
+.signin main{max-width:920px;min-height:100vh;display:grid;align-items:center;padding:20px}
+.auth{display:grid;grid-template-columns:1fr 1fr;border-radius:28px;overflow:hidden;background:var(--card);box-shadow:0 30px 70px #0b053080}
+.pitch{padding:48px 36px;color:#fff;display:flex;flex-direction:column;justify-content:flex-end;background:radial-gradient(circle at 25% 20%,#2ee6c5 0 60px,transparent 62px),radial-gradient(circle at 72% 34%,#ff8fab 0 95px,transparent 97px),radial-gradient(circle at 38% 48%,#ffc46bcc 0 45px,transparent 47px),#24126b}
+.pitch h2{font-size:2.1rem;line-height:1.15;margin:260px 0 8px}
+#login{border:0;border-radius:0;box-shadow:none;padding:40px 36px}
+.roles{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.roles button{background:var(--soft);color:var(--a);margin:0}
+#login label input{margin-top:6px;padding:13px}
+#login>button{padding:14px;margin-top:10px;background:linear-gradient(100deg,#4f35c9,#b02a78)}
+@media(max-width:700px){.auth{grid-template-columns:1fr}.pitch{display:none}}
